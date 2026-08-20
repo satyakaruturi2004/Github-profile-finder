@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GitHub Profile Finder</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>GitHub<span class="accent">Finder</span></h1>
+      <p class="subtitle">Search any GitHub username to view their profile stats</p>
+    </header>
+
+    <form id="searchForm" class="search-form">
+      <input
+        type="text"
+        id="usernameInput"
+        placeholder="Enter a GitHub username e.g. octocat"
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="message" class="message"></div>
+    <div id="loader" class="loader hidden"></div>
+
+    <section id="profileCard" class="profile-card hidden">
+      <img id="avatar" class="avatar" src="" alt="User avatar" />
+      <div class="profile-info">
+        <h2 id="name"></h2>
+        <a id="profileLink" href="#" target="_blank" rel="noopener noreferrer">
+          @<span id="username"></span>
+        </a>
+        <p id="bio" class="bio"></p>
+
+        <div class="stats">
+          <div class="stat">
+            <span id="repos" class="stat-value">0</span>
+            <span class="stat-label">Repos</span>
+          </div>
+          <div class="stat">
+            <span id="followers" class="stat-value">0</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div class="stat">
+            <span id="following" class="stat-value">0</span>
+            <span class="stat-label">Following</span>
+          </div>
+        </div>
+
+        <div class="meta">
+          <span id="location">📍 Not specified</span>
+          <span id="company">🏢 Not specified</span>
+          <span id="joined">📅 Joined —</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
